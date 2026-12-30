@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acquisitions — Flesch</title>
+  <meta name="description" content="Works of art available for acquisition from Flesch, and a way for collectors and artists to get in touch.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Asset&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css?v=20261208a">
+  <link rel="stylesheet" href="css/base.css?v=20261208a">
+  <link rel="stylesheet" href="css/components.css?v=20261208a">
+  <link rel="stylesheet" href="css/pages.css?v=20261208a">
+  <script src="js/site.js?v=20261208a" defer></script>
+  <script src="js/contact.js?v=20261208a" defer></script>
+  <script src="js/gallery.js?v=20261208a" defer></script>
+  <script src="js/categories.js?v=20261208a" defer></script>
+  <!-- Visitor statistics (GoatCounter: privacy-friendly, no cookies). Dashboard: https://madelineheller.goatcounter.com -->
+  <script data-goatcounter="https://madelineheller.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body class="theme-project">
+  <div data-nav></div>
+
+  <main>
+    <section class="project-hero project-hero--centered">
+      <div class="container">
+        <h1 class="display-sans">Acquisitions</h1>
+        <p class="project-hero__subtitle">Works available for acquisition</p>
+        <p class="prose project-hero__intro">
+          A selection of works I currently have available. Some prices are listed; others are available on request.
+          If you are looking for a particular artist or work, or would like to see the full
+          portfolio, send me a note below.
+        </p>
+        <p class="prose project-hero__intro">
+          <strong>Artists:</strong> I&rsquo;m always looking to connect with new artists. See what Flesch
+          looks for and offers, and submit your work, on the <a class="link" href="artists.html">Artists page</a>.
+        </p>
+        <div class="flesch-about">
+          <img class="flesch-about__logo" src="assets/images/flesch-logo.jpg" width="900" height="1177" decoding="async" alt="The Flesch logo: a vintage sepia photograph of a young bride in a white lace dress embracing a small elderly woman in a floral dress, with the word Flesch in cream script across the bottom.">
+          <div class="flesch-about__text">
+            <h2 class="flesch-about__title">About Flesch</h2>
+            <p>Flesch is an independent gallery program based in New York, founded by art historian and
+            curator Madeline Heller. It works with emerging artists and with collectors, placing works with
+            people who will live with them. <em>In The Flesch</em>, a magazine of art criticism and market
+            analysis, is coming soon.</p>
+            <p>The name Flesch comes from my great-great-grandmother, Fanny Flesch, shown here with my
+            grandmother on her wedding day. Flesch is a way of carrying her name forward.</p>
+          </div>
+        </div>
+        <div class="social-hero__links">
+          <a class="btn" href="https://www.instagram.com/flesch.gallery/" target="_blank" rel="noopener">Follow @flesch.gallery on Instagram</a>
+          <a class="btn btn--outline" href="https://www.threads.net/@flesch.gallery" target="_blank" rel="noopener">Follow on Threads</a>
+          <a class="btn btn--outline" href="https://intheflesch.substack.com" target="_blank" rel="noopener">Read on Substack</a>
+          <a class="btn btn--outline" href="subscribe.html">Subscribe to the Newsletter</a>
+        </div>
+        <nav class="jump" aria-label="Jump to a section">
+          <a href="#available">Available works</a>
+          <a href="#sold">Previously sold</a>
+          <a href="#inquire">Inquire</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ================= AVAILABLE WORKS =================
+         HOW TO ADD A WORK: copy the whole <article class="acq-work"> block below, then
+         replace the images, artist, title, details and status, and change data-work to
+         "Artist, Title". Status can be: Available, Reserved or Sold (use the matching
+         acq-work__status--available / --reserved / --sold class). -->
+    <section class="section--tight acq-section" id="available">
+      <div class="container">
+        <h2 class="about__title">Available Works</h2>
+
+        <div class="acq-filter" role="group" aria-label="Show works by type" data-acq-filter hidden>
+          <button type="button" data-show="all" aria-pressed="true">All</button>
+          <button type="button" data-show="paintings" aria-pressed="false">Paintings</button>
+          <button type="button" data-show="prints" aria-pressed="false">Prints</button>
+          <button type="button" data-show="drawings" aria-pressed="false">Drawings</button>
+        </div>
+        <p class="acq-filter__status" role="status" data-acq-filter-status></p>
+
+        <div class="acq-grid">
+
+          <article class="acq-work" data-category="paintings">
+            <div class="acq-work__image">
+              <a href="work-harry-newman-the-stream.html">
+                <img src="assets/images/acquisitions/harry-newman-long-island.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="The Stream, an impressionist oil landscape by Harry W. Newman: a winding stream through a wintry valley with bare trees, purple-blue hills and a pink and blue sky, in a wide carved gilt frame.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Harry W. Newman (1873&ndash;1946)</p>
+              <h3 class="acq-work__title"><a href="work-harry-newman-the-stream.html"><em>The Stream</em></a></h3>
+              <p class="acq-work__meta">Oil on paperboard<br>8 &times; 10 in.; approx. 17&frac12; &times; 15&frac12; in. in a carved gilt frame<br>Estate signed lower right &ldquo;Harry Newman E.S.&rdquo;; Harry Newman estate stamps on the back<br>Label of Alexander Gallery, New York, from its <em>Long Island Landscape Paintings</em></p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">Price on request</p>
+              <a class="link acq-work__more" href="work-harry-newman-the-stream.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Harry W. Newman, The Stream">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="prints">
+            <div class="acq-work__image">
+              <a href="work-dali-el-greco.html">
+                <img src="assets/images/acquisitions/dali-el-greco.jpg" width="1254" height="1254" loading="lazy" decoding="async" alt="A sepia etching of a bearded man in profile wearing a ruffled collar, signed Dalí in the plate, shown with a white mat in a thin brown frame.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Salvador Dalí (1904–1989)</p>
+              <h3 class="acq-work__title"><a href="work-dali-el-greco.html"><em>El Greco</em></a></h3>
+              <p class="acq-work__meta">Etching in sepia, circa 1968<br>Plate approx. 6¾ × 4⅞ in.; sheet approx. 10¼ × 8½ in.<br>Signed in the plate; unnumbered<br>Currently unframed; frame shown for illustration</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">$800, shipping included (continental US)</p>
+              <a class="link acq-work__more" href="work-dali-el-greco.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Salvador Dalí (1904–1989), El Greco">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="prints">
+            <div class="acq-work__image">
+              <a href="work-ken-orton-attention.html">
+                <img src="assets/images/acquisitions/ken-orton-attention-front.jpg" width="1254" height="1254" alt="Attention, a limited edition giclée print by Ken Orton: a close-up still life of vintage glass jars and bottles with embossed lettering, shown in a white mat, signed and numbered in pencil.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Ken Orton</p>
+              <h3 class="acq-work__title"><a href="work-ken-orton-attention.html"><em>Attention</em></a></h3>
+              <p class="acq-work__meta">Limited edition giclée on paper, hand finished by the artist<br>Matted, with hard backing board<br>11 &times; 14 in.<br>Signed and numbered 3/500<br>With the gallery&rsquo;s giclée certificate</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">Price on request</p>
+              <a class="link acq-work__more" href="work-ken-orton-attention.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Ken Orton, Attention">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="paintings">
+            <div class="acq-work__image">
+              <a href="work-sunset-riders.html">
+                <img src="assets/images/acquisitions/sunset-riders-front.jpg" width="1129" height="1200" loading="lazy" decoding="async" alt="Sunset Riders, a vintage impressionist oil painting: riders on horseback with long lances driving dark bulls through a glowing landscape of gold and amber light, painted with thick textured brushwork, in a dark carved wood frame with a linen liner.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Unidentified artist, signed &ldquo;H.&nbsp;K&hellip;&rdquo;</p>
+              <h3 class="acq-work__title"><a href="work-sunset-riders.html">Sunset Riders</a></h3>
+              <p class="acq-work__meta">Impressionist oil painting, c. 1970s<br>Signed lower right; initials &ldquo;H.&nbsp;K&rdquo;, the rest partially legible<br>Approx. 18 &times; 16 in.<br>In an ornate carved wood frame with linen liner<br>Good vintage condition, with light age-related wear to the frame</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">Price on request</p>
+              <a class="link acq-work__more" href="work-sunset-riders.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Sunset Riders, vintage oil painting">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="paintings">
+            <div class="acq-work__image">
+              <a href="work-after-van-dyck-james-stuart.html">
+                <img src="assets/images/acquisitions/after-van-dyck-james-stuart.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="A full-length oil portrait after Anthony van Dyck: a young nobleman with long curly hair, a white lace collar and a black cloak bearing the silver star of the Order of the Garter, resting his hand on the head of a tall tan greyhound, against a dark curtain, in a gilt wood frame.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">After Anthony van Dyck</p>
+              <h3 class="acq-work__title"><a href="work-after-van-dyck-james-stuart.html"><em>James Stuart, Duke of Richmond and Lennox</em></a></h3>
+              <p class="acq-work__meta">Oil painting, a later copy of Van Dyck&rsquo;s portrait of about 1633&ndash;35 in the Metropolitan Museum of Art, New York<br>In a gilt wood frame; approx. 19 &times; 30 in. framed<br>Old handwritten label on the back identifying the subject<br>Accompanied by a brochure of the New York icon painter and restorer Antoine M. Solounias</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">Price on request</p>
+              <a class="link acq-work__more" href="work-after-van-dyck-james-stuart.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="After Anthony van Dyck, James Stuart, Duke of Richmond and Lennox">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="prints">
+            <div class="acq-work__image">
+              <a href="work-brodowski-september-63.html">
+                <img src="assets/images/acquisitions/brodowski-september-63.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="A color block print by Samantha Brodowski in black, ochre and cream: a woman in a checked dress sits on the floor hugging a small child beside a curved floor lamp whose cone of light falls across a dark, streaked background; matted in a silver frame.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Samantha Brodowski</p>
+              <h3 class="acq-work__title"><a href="work-brodowski-september-63.html"><em>September 63</em></a></h3>
+              <p class="acq-work__meta">Color block print on paper, September 1963<br>Edition 4/4; titled, numbered and signed in pencil<br>Approx. 19 &times; 23&frac12; in., matted and framed by Atelier Ren&eacute;e Fine Framing, Red Hook, New York</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">Price on request</p>
+              <a class="link acq-work__more" href="work-brodowski-september-63.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Samantha Brodowski, September 63">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="drawings">
+            <div class="acq-work__image">
+              <a href="work-con-fe-y-esperanza.html">
+                <img src="assets/images/acquisitions/firartiga-water-jar.jpg" width="672" height="838" loading="lazy" decoding="async" alt="A detailed black pen-and-ink drawing on cream paper, mounted on a black mat: a woman balancing a water jar on her head stands among layered faces, children, palm trees and small houses, with a cigar-smoking man beside a rising chart in the upper right.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Unidentified artist, signed &ldquo;Firartiga 76&rdquo;</p>
+              <h3 class="acq-work__title"><a href="work-con-fe-y-esperanza.html"><em>Con fe y esperanza</em></a></h3>
+              <p class="acq-work__meta">Pen and black ink on paper, 1976<br>Sheet approx. 16&frac14; &times; 22&frac14; in.; framed approx. 21&frac34; &times; 26&frac14; in.<br>Signed and dated in blue ink lower right; inscribed with a Spanish dedication, signed and dated Oct. 28-78<br>Framed in silver metal with a black mat</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">Price on request</p>
+              <a class="link acq-work__more" href="work-con-fe-y-esperanza.html">View details and translation &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Signed Firartiga 76, Con fe y esperanza">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="prints">
+            <div class="acq-work__image">
+              <a href="work-maccari-the-exhibition.html">
+                <img src="assets/images/acquisitions/maccari-the-exhibition.jpg" width="1254" height="1254" loading="lazy" decoding="async" alt="The Exhibition, an etching by Mino Maccari: a small line drawing of a man in a suit bending forward beside a woman in a hat who touches his back, with a seated woman holding a fan of cards at the left, printed in the centre of a large cream sheet with deckled edges and signed and numbered in pencil beneath.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Mino Maccari (1898–1989)</p>
+              <h3 class="acq-work__title"><a href="work-maccari-the-exhibition.html"><em>The Exhibition</em></a></h3>
+              <p class="acq-work__meta">Original print (etching) on paper, c. 1960s<br>Approx. 35 × 25 cm (13¾ × 9¾ in.)<br>Hand signed in pencil lower right; numbered 57/65 lower left</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">Price on request</p>
+              <a class="link acq-work__more" href="work-maccari-the-exhibition.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Mino Maccari (1898–1989), The Exhibition">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="prints">
+            <div class="acq-work__image">
+              <a href="work-maccari-figures-behind-a-grid.html">
+                <img src="assets/images/acquisitions/maccari-figures-behind-a-grid.jpg" width="1226" height="1600" loading="lazy" decoding="async" alt="Figures behind a grid, an etching by Mino Maccari: a woman in a tricorn hat and shaded cape stands at the left, looking at a nude woman in a feathered hat and a bearded man who stand behind a grid of lines, drawn in fine continuous black line within a pressed plate mark.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Mino Maccari (1898–1989)</p>
+              <h3 class="acq-work__title"><a href="work-maccari-figures-behind-a-grid.html">Figures behind a grid</a></h3>
+              <p class="acq-work__meta">Original print (etching) on paper, c. 1960s<br>Approx. 35 × 25 cm (13¾ × 9¾ in.)<br>Hand signed in pencil lower right; numbered 57/65 lower left</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">Price on request</p>
+              <a class="link acq-work__more" href="work-maccari-figures-behind-a-grid.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Mino Maccari (1898–1989), Figures behind a grid">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="prints">
+            <div class="acq-work__image">
+              <a href="work-maccari-the-painter-and-the-model.html">
+                <img src="assets/images/acquisitions/maccari-the-painter-and-the-model.jpg" width="1148" height="1600" loading="lazy" decoding="async" alt="The Painter and the Model, an etching by Mino Maccari: a man holds up a drawing of a nude figure while a woman with her hair pinned up sits beside him with a pencil in her hand, drawn in fine continuous black line within a pressed plate mark, in the centre of a large cream sheet.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Mino Maccari (1898–1989)</p>
+              <h3 class="acq-work__title"><a href="work-maccari-the-painter-and-the-model.html"><em>The Painter and the Model</em></a></h3>
+              <p class="acq-work__meta">Original print (etching) on paper, c. 1960s<br>Approx. 35 × 25 cm (13¾ × 9¾ in.)<br>Hand signed in pencil lower right; numbered 57/65 lower left</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">Price on request</p>
+              <a class="link acq-work__more" href="work-maccari-the-painter-and-the-model.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Mino Maccari (1898–1989), The Painter and the Model">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="prints">
+            <div class="acq-work__image">
+              <a href="work-jaques-wool-grass.html">
+                <img src="assets/images/acquisitions/jaques-wool-grass.jpg" width="360" height="360" loading="lazy" decoding="async" alt="Wool Grass, an etching by Bertha E. Jaques: a tall narrow plate showing sprays of tiny dark flowers on long curving stems that loop across a pale sepia ground, set in a cream mat.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Bertha E. Jaques (1863–1941)</p>
+              <h3 class="acq-work__title"><a href="work-jaques-wool-grass.html"><em>Wool Grass</em></a></h3>
+              <p class="acq-work__meta">Etching on paper, inscribed 1933<br>Plate approx. 6 × 13 in.; mat approx. 14 × 18 in.<br>Signed in pencil “Bertha E. Jaques” lower right; inscribed “Wool grass – To the Boultons – 1933” lower left</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">$400</p>
+              <a class="link acq-work__more" href="work-jaques-wool-grass.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Bertha E. Jaques (1863–1941), Wool Grass">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="prints">
+            <div class="acq-work__image">
+              <a href="work-color-lithograph-bird-figure.html">
+                <img src="assets/images/acquisitions/color-lithograph-bird-figure.jpg" width="360" height="360" loading="lazy" decoding="async" alt="A color lithograph in the style of Joan Miró: a bird-like figure with a green, yellow and black head and a red-and-black eye, over a teal splatter ground with airbrushed blue, yellow, pink and black spots, black stars, and red and yellow strokes, on cream paper.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Unattributed, in the style of Joan Miró</p>
+              <h3 class="acq-work__title"><a href="work-color-lithograph-bird-figure.html">Untitled (bird figure)</a></h3>
+              <p class="acq-work__meta">Color lithograph on cream paper<br>Sheet approx. 11½ × 14 in.<br>Unsigned and unnumbered; no watermark. Printed in the manner of Joan Miró (1893–1983)</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">$345</p>
+              <a class="link acq-work__more" href="work-color-lithograph-bird-figure.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Unattributed, in the style of Joan Miró, Untitled (bird figure)">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="prints">
+            <div class="acq-work__image">
+              <a href="work-leheutre-harbor-sagot.html">
+                <img src="assets/images/acquisitions/leheutre-harbor-sagot.jpg" width="1254" height="1254" loading="lazy" decoding="async" alt="A harbor scene in fine etched lines: moored sailing boats with tall masts, a church tower and rows of tall houses along the quay, with two small figures in the foreground, on warm cream paper.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Gustave Leheutre (1861–1932)</p>
+              <h3 class="acq-work__title"><a href="work-leheutre-harbor-sagot.html">Harbor scene with boats</a></h3>
+              <p class="acq-work__meta">Etching on paper, made as a trade card for the print publisher Ed. Sagot, Paris<br>Print approx. 6½ × 4¾ in.; mat approx. 18 × 14 in.<br>Signed in the plate lower left; Sagot imprint printed below the image; pencil inscription “D.78 IV/IV” on the mat (probably a catalogue reference, unconfirmed)</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">Price on request</p>
+              <a class="link acq-work__more" href="work-leheutre-harbor-sagot.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Gustave Leheutre (1861–1932), Harbor scene with boats">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="paintings">
+            <div class="acq-work__image">
+              <a href="work-estate-of-ron-asche-ladders.html">
+                <img src="assets/images/acquisitions/estate-of-ron-asche-ladders.jpg?v=20261208a" width="360" height="360" loading="lazy" decoding="async" alt="A long, narrow horizontal abstract painting on raw canvas: a pink, white and blue ground with a dark bird-like form, small white ladder shapes and tiny windows, with unpainted cream canvas and loose threads at the edges.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Stamped “From the Estate of Ron Asche”</p>
+              <h3 class="acq-work__title"><a href="work-estate-of-ron-asche-ladders.html">Untitled (ladders and bird)</a></h3>
+              <p class="acq-work__meta">Paint on unstretched canvas<br>Approx. 48 × 19½ in.<br>Stamped on the back “Original Artwork From the Estate of Ron Asche”; no signature seen on the front</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">Price on request</p>
+              <a class="link acq-work__more" href="work-estate-of-ron-asche-ladders.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Stamped “From the Estate of Ron Asche”, Untitled (ladders and bird)">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="paintings">
+            <div class="acq-work__image">
+              <a href="work-tripp-blue-and-pink.html">
+                <img src="assets/images/acquisitions/tripp-blue-and-pink.jpg" width="360" height="360" loading="lazy" decoding="async" alt="A small abstract painting: a deep blue rectangle edged in pink, with a bright patch of pink, gold and blue paint at its centre, set on a pale grey-blue canvas with a signature in the lower right of the blue area.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Signed “Tripp”</p>
+              <h3 class="acq-work__title"><a href="work-tripp-blue-and-pink.html">Untitled (blue and pink)</a></h3>
+              <p class="acq-work__meta">Oil on canvas (according to the auction listing)<br>Approx. 11 × 14 in., unframed on stretcher bars<br>Signed “Tripp” lower right, with a small mark that may be a date<br>A small area of paint loss at the centre of the blue field</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">Price on request</p>
+              <a class="link acq-work__more" href="work-tripp-blue-and-pink.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Signed “Tripp”, Untitled (blue and pink)">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="prints">
+            <div class="acq-work__image">
+              <a href="work-jansem-girl-with-a-doll.html">
+                <img src="assets/images/acquisitions/jansem-girl-with-a-doll.jpg" width="1254" height="1254" loading="lazy" decoding="async" alt="A black-and-white lithograph of a girl with dark bobbed hair crouched on the floor, holding a rag doll with wild hair, shown in a thin dark frame.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Jean Jansem (1920–2013)</p>
+              <h3 class="acq-work__title"><a href="work-jansem-girl-with-a-doll.html"><em>Girl with a Doll</em></a></h3>
+              <p class="acq-work__meta">Lithograph<br>Signed in pencil lower right; numbered 29/100 lower left<br>Mounted in a folded sheet inscribed “Meilleurs Vœux, Jansem”<br>Currently unframed; frame shown for illustration</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">$350</p>
+              <a class="link acq-work__more" href="work-jansem-girl-with-a-doll.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Jean Jansem (1920–2013), Girl with a Doll">Inquire about this work</a>
+            </div>
+          </article>
+
+          <article class="acq-work" data-category="paintings">
+            <div class="acq-work__image">
+              <a href="work-double-sided-abstract-face-lake-landscape.html">
+                <img src="assets/images/acquisitions/double-sided-abstract-face-lake-landscape.jpg" width="1086" height="1448" loading="lazy" decoding="async" alt="An abstract mask-like face with a long pointed nose and narrow dark eyes, painted in textured ochre, rust and black, in a carved gilt-tone frame.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Unknown artist</p>
+              <h3 class="acq-work__title"><a href="work-double-sided-abstract-face-lake-landscape.html"><em>Abstract Face / Lake Landscape with Swans</em></a></h3>
+              <p class="acq-work__meta">Double-sided painting on board<br>Front: abstract face. Back: lake landscape<br>In a carved gilt-tone frame; no signature seen</p>
+              <p class="acq-work__status acq-work__status--available">Available</p>
+              <p class="acq-work__price">$250</p>
+              <a class="link acq-work__more" href="work-double-sided-abstract-face-lake-landscape.html">View details &rarr;</a>
+              <a class="btn acq-work__inquire" href="#inquire" data-work="Unknown artist, Abstract Face / Lake Landscape with Swans">Inquire about this work</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PREVIOUSLY SOLD =================
+         Same card as above, with the --sold status, no price, and a "similar" button. -->
+    <section class="section--tight acq-section" id="sold">
+      <div class="container">
+        <h2 class="about__title">Previously Sold</h2>
+        <p class="inquiries__intro">A selection of works that have found new homes, to give a sense of my eye and what I collect.
+          If one of these speaks to you, I&rsquo;m happy to look for something similar.</p>
+
+        <div class="acq-grid">
+
+          <article class="acq-work">
+            <div class="acq-work__image">
+              <a href="work-kawano-kaoru-yellow-canary.html">
+                <img src="assets/images/acquisitions/kawano-kaoru-yellow-canary.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="Yellow Canary, a Japanese woodblock print by Kawano Kaoru: a long-haired woman in profile against a black background looks down at a small yellow bird perched on her shoulder; shown in a cream mat and a wavy black frame.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">Kawano Kaoru</p>
+              <h3 class="acq-work__title"><a href="work-kawano-kaoru-yellow-canary.html"><em>Yellow Canary</em></a></h3>
+              <p class="acq-work__meta">Japanese shin hanga color woodblock print<br>Image approx. 4 3/8 &times; 6 3/8 in.<br>Signed with the artist&rsquo;s seal</p>
+              <p class="acq-work__status acq-work__status--sold">Sold</p>
+              <a class="link acq-work__more" href="work-kawano-kaoru-yellow-canary.html">View details &rarr;</a>
+              <a class="btn btn--outline acq-work__inquire" href="#inquire" data-similar="Kawano Kaoru, Yellow Canary">Looking for something similar?</a>
+            </div>
+          </article>
+
+          <article class="acq-work">
+            <div class="acq-work__image">
+              <a href="work-trowell-seated-ancestor-portrait.html">
+                <img src="assets/images/acquisitions/ancestor-portrait-gold.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="A large framed portrait of a seated East Asian official or ancestor figure with a white beard, wearing a gold-trimmed hat and dark robes, holding a string of beads, seated on a chair draped in blue and red against a gold leaf background, in a distressed black frame.">
+              </a>
+              <div class="acq-work__views" aria-hidden="true"></div>
+            </div>
+            <div class="acq-work__info">
+              <p class="acq-work__artist">J. Trowell</p>
+              <h3 class="acq-work__title"><a href="work-trowell-seated-ancestor-portrait.html">Seated ancestor portrait</a></h3>
+              <p class="acq-work__meta">Paint and gold leaf on canvas<br>Approx. 46 &times; 37 in.<br>Signed and dated &ldquo;J. Trowell 78&rdquo; near the figure&rsquo;s foot<br>In the manner of 19th-century Late Qing dynasty ancestor portraits</p>
+              <p class="acq-work__status acq-work__status--sold">Sold</p>
+              <a class="link acq-work__more" href="work-trowell-seated-ancestor-portrait.html">View details &rarr;</a>
+              <a class="btn btn--outline acq-work__inquire" href="#inquire" data-similar="J. Trowell, seated ancestor portrait on gold leaf">Looking for something similar?</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INQUIRE ================= -->
+    <section class="section inquiries" id="inquire">
+      <div class="container">
+        <h2 class="about__title">Inquire</h2>
+        <p class="inquiries__intro">
+          Interested in a work, searching for something specific, or would like to see the
+          full portfolio? Are you an artist who would like to share your work? Tell me a little
+          about what you have in mind and I&rsquo;ll be in touch.
+        </p>
+
+        <form class="inquiry" data-endpoint="https://formspree.io/f/xyekejkr" method="post" aria-describedby="inquiry-status">
+          <div class="inquiry__row">
+            <div class="inquiry__field">
+              <label for="inq-name">Name</label>
+              <input id="inq-name" name="name" type="text" autocomplete="name" required maxlength="100">
+            </div>
+            <div class="inquiry__field">
+              <label for="inq-email">Email</label>
+              <input id="inq-email" name="email" type="email" autocomplete="email" required maxlength="150">
+            </div>
+          </div>
+
+          <div class="inquiry__field">
+            <label for="inq-type">I am interested in</label>
+            <select id="inq-type" name="inquiry_type">
+              <option>A work listed above</option>
+              <option>A work I am looking for</option>
+              <option>The full portfolio</option>
+              <option data-subject="Artist inquiry from fleschgallery.com">I&rsquo;m an artist interested in working with you</option>
+              <option>Something else</option>
+            </select>
+          </div>
+
+          <div class="inquiry__field">
+            <label for="inq-work">Work or artist <span class="inquiry__optional">(optional)</span></label>
+            <input id="inq-work" name="work_or_artist" type="text" maxlength="200">
+          </div>
+
+          <div class="inquiry__field">
+            <label for="inq-message">Message</label>
+            <textarea id="inq-message" name="message" required minlength="10" maxlength="5000"></textarea>
+          </div>
+
+          <!-- Spam trap: hidden from people; bots tend to fill it in -->
+          <div class="inquiry__hp" aria-hidden="true">
+            <label for="inq-website">Leave this field empty</label>
+            <input id="inq-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" name="_subject" value="Acquisitions inquiry from fleschgallery.com">
+          <input type="hidden" name="form_page" value="Acquisitions">
+
+          <div class="inquiry__actions">
+            <button class="btn" type="submit">Send inquiry</button>
+            <p class="inquiry__status" id="inquiry-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div data-footer></div>
+</body>
+</html>

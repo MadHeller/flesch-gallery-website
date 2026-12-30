@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flesch — Independent Gallery Program, New York</title>
+  <meta name="description" content="Flesch is an independent gallery program in New York, founded by art historian and curator Madeline Heller. Works of art for acquisition, emerging artists, events, and In The Flesch.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Asset&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css?v=20261208a">
+  <link rel="stylesheet" href="css/base.css?v=20261208a">
+  <link rel="stylesheet" href="css/components.css?v=20261208a">
+  <link rel="stylesheet" href="css/pages.css?v=20261208a">
+  <script src="js/site.js?v=20261208a" defer></script>
+  <script src="js/contact.js?v=20261208a" defer></script>
+  <!-- Visitor statistics (GoatCounter: privacy-friendly, no cookies). Dashboard: https://madelineheller.goatcounter.com -->
+  <script data-goatcounter="https://madelineheller.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body class="theme-home">
+  <div data-nav></div>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="hero__email"><a class="link" href="mailto:Madeline-Heller@outlook.com">Madeline-Heller@outlook.com</a></p>
+        <h1 class="hero__word">Flesch</h1>
+
+        <div class="hero__grid">
+          <div class="hero__bio">
+            <p>
+              Flesch is an independent gallery program based in New York, founded by art
+              historian and curator Madeline Heller. It works with emerging artists and with
+              collectors, placing works with people who will live with them. <em>In The Flesch</em>,
+              a magazine of art criticism and market analysis, is coming soon.
+            </p>
+            <p class="hero__role">Art &middot; Objects &middot; Collecting</p>
+            <div class="hero__buttons">
+              <a class="btn" href="acquisitions.html">Browse Acquisitions</a>
+              <a class="btn btn--outline" href="artists.html">For Artists</a>
+              <a class="btn btn--outline" href="events.html">Events</a>
+              <a class="btn btn--outline" href="subscribe.html">Subscribe to the Newsletter</a>
+            </div>
+          </div>
+
+          <div class="hero__portrait">
+            <img src="assets/images/flesch-logo.jpg" width="900" height="1177" alt="The Flesch logo: a vintage sepia photograph of a young bride in a white lace dress embracing a small elderly woman in a floral dress, with the word Flesch in cream script across the bottom.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="about__title">About Flesch.</h2>
+        <div class="about__body prose">
+          <p>
+            The name Flesch comes from my great-great-grandmother, Fanny Flesch, shown here with my
+            grandmother on her wedding day. Flesch is a way of carrying her name forward.
+          </p>
+          <p>
+            Flesch offers works of art for acquisition, advises collectors, and works with artists
+            at the start of their careers. For more about the founder, visit
+            <a class="link" href="https://madelineheller.com">madelineheller.com</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INQUIRIES ================= -->
+    <section class="section inquiries" id="inquiries">
+      <div class="container">
+        <h2 class="about__title">Inquiries</h2>
+        <p class="inquiries__intro">
+          Interested in a work, a consultation, or showing with Flesch?
+          Send a note below and I&rsquo;ll get back to you.
+        </p>
+        <p class="inquiries__acq">
+          Looking to acquire a work? <a class="btn" href="acquisitions.html">Browse Acquisitions</a>
+        </p>
+
+        <!-- Sends to Formspree (messages arrive by email). To switch to a different
+             form, replace the link in data-endpoint. If it is ever empty, the form
+             asks visitors to email directly instead. -->
+        <form class="inquiry" data-endpoint="https://formspree.io/f/xyekejkr" method="post" aria-describedby="inquiry-status">
+          <div class="inquiry__row">
+            <div class="inquiry__field">
+              <label for="inq-name">Name</label>
+              <input id="inq-name" name="name" type="text" autocomplete="name" required maxlength="100">
+            </div>
+            <div class="inquiry__field">
+              <label for="inq-email">Email</label>
+              <input id="inq-email" name="email" type="email" autocomplete="email" required maxlength="150">
+            </div>
+          </div>
+
+          <div class="inquiry__field">
+            <label for="inq-type">What is your inquiry about? <span class="inquiry__optional">(optional)</span></label>
+            <select id="inq-type" name="inquiry_type" autocomplete="off">
+              <option value="">Choose one</option>
+              <option>Acquiring a work</option>
+              <option>Art advisory or sourcing</option>
+              <option>Collaboration</option>
+              <option data-subject="Artist inquiry from fleschgallery.com">I&rsquo;m an artist interested in working with you</option>
+              <option>Something else</option>
+            </select>
+          </div>
+
+          <div class="inquiry__field">
+            <label for="inq-message">Message</label>
+            <textarea id="inq-message" name="message" required minlength="10" maxlength="5000"></textarea>
+          </div>
+
+          <!-- Spam trap: hidden from people; bots tend to fill it in -->
+          <div class="inquiry__hp" aria-hidden="true">
+            <label for="inq-website">Leave this field empty</label>
+            <input id="inq-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" name="_subject" value="New inquiry from fleschgallery.com">
+
+          <div class="inquiry__actions">
+            <button class="btn" type="submit">Send inquiry</button>
+            <p class="inquiry__status" id="inquiry-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div data-footer></div>
+</body>
+</html>

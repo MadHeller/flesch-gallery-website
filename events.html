@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events — Flesch</title>
+  <meta name="description" content="Flesch pop-ups and exhibitions, plus a curated calendar of art fairs, museum shows, and opportunities for artists, chosen by Madeline Heller.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Asset&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css?v=20261208a">
+  <link rel="stylesheet" href="css/base.css?v=20261208a">
+  <link rel="stylesheet" href="css/components.css?v=20261208a">
+  <link rel="stylesheet" href="css/pages.css?v=20261208a">
+  <script src="js/site.js?v=20261208a" defer></script>
+  <script src="js/contact.js?v=20261208a" defer></script>
+  <script src="js/events.js?v=20261208a" defer></script>
+  <!-- Visitor statistics (GoatCounter: privacy-friendly, no cookies). Dashboard: https://madelineheller.goatcounter.com -->
+  <script data-goatcounter="https://madelineheller.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body class="theme-project">
+  <div data-nav></div>
+
+  <main>
+    <section class="project-hero project-hero--centered">
+      <div class="container">
+        <h1 class="display-sans">Events</h1>
+        <p class="project-hero__subtitle">Flesch events and what&rsquo;s on in the art world</p>
+        <p class="prose project-hero__intro">
+          Pop-ups and exhibitions from Flesch, alongside a hand-picked calendar of fairs, museum shows and
+          opportunities for artists that I think are worth your time.
+        </p>
+        <nav class="jump" aria-label="Jump to a section">
+          <a href="#flesch-events">Flesch events</a>
+          <a href="#art-world">Around the art world</a>
+          <a href="#opportunities">Opportunities</a>
+          <a href="#share">Share an event</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ================= FLESCH EVENTS =================
+         Add Flesch pop-ups / exhibitions / news club here as <li class="event"> items (same as below). -->
+    <section class="section--tight acq-section" id="flesch-events">
+      <div class="container">
+        <h2 class="about__title">Flesch Events</h2>
+        <p class="inquiries__intro">
+          Pop-up exhibitions in the Hamptons and upstate New York, and the Flesch news club, are coming soon.
+          Dates will be announced here and on <a class="link" href="https://www.instagram.com/flesch.gallery/" target="_blank" rel="noopener">@flesch.gallery</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= AROUND THE ART WORLD =================
+         Sorted by date. Remove events once they have finished. -->
+    <section class="section--tight acq-section" id="art-world">
+      <div class="container">
+        <h2 class="about__title">Around the Art World</h2>
+        <div class="view-toggle" role="group" aria-label="Calendar layout">
+          <button type="button" class="view-toggle__btn" data-view="list" aria-pressed="true">List</button>
+          <button type="button" class="view-toggle__btn" data-view="grid" aria-pressed="false">Grid</button>
+        </div>
+        <ul class="events">
+          <li class="event">
+            <p class="event__date">Now &ndash; Jan 10, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>The Lost World: The Art of Minnie Evans</em></h3>
+              <p class="event__venue">Whitney Museum of American Art, New York</p>
+              <p class="event__why">A self-taught visionary whose dreamlike drawings are rarely seen in New York.</p>
+              <a class="link event__link" href="https://whitney.org/exhibitions" target="_blank" rel="noopener">whitney.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Jan 10, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Costume Art</em></h3>
+              <p class="event__venue">The Met Fifth Avenue, New York</p>
+              <p class="event__why">The Costume Institute exhibition behind this year&rsquo;s Met Gala.</p>
+              <a class="link event__link" href="https://www.metmuseum.org/exhibitions" target="_blank" rel="noopener">metmuseum.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Jan 10, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">86th Artist Members Exhibition</h3>
+              <p class="event__venue">Guild Hall, East Hampton</p>
+              <p class="event__why">Guild Hall&rsquo;s long-running annual show of work by its East End artist members.</p>
+              <a class="link event__link" href="https://www.guildhall.org/events/86th-artist-members-exhibition/" target="_blank" rel="noopener">guildhall.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Jan 10, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Michael A. Butler, <em>Somewhere in Time</em></h3>
+              <p class="event__venue">Guild Hall, East Hampton</p>
+              <p class="event__why">A solo exhibition opening alongside the Artist Members show.</p>
+              <a class="link event__link" href="https://guildhall.org/events" target="_blank" rel="noopener">guildhall.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Jan 16, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Louise Giovanelli, <em>In the Light of False Suns</em></h3>
+              <p class="event__venue">White Cube Mason&rsquo;s Yard, London</p>
+              <p class="event__why">Luminous, cinematic paintings by one of the most talked-about young British painters.</p>
+              <a class="link event__link" href="https://www.whitecube.com/exhibitions" target="_blank" rel="noopener">whitecube.com</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Jan 17, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Siena: The Art of Bronze, 1450&ndash;1500</em></h3>
+              <p class="event__venue">The Frick Collection, New York</p>
+              <p class="event__why">About forty Sienese bronzes, many not shown outside Tuscany before.</p>
+              <a class="link event__link" href="https://www.frick.org/exhibitions/siena" target="_blank" rel="noopener">frick.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Jan 18, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Coumba Samba, <em>Stars and Stripes</em></h3>
+              <p class="event__venue">Whitney Museum of American Art, New York</p>
+              <p class="event__why">A gallery show by Coumba Samba at the Whitney, on view through January 18.</p>
+              <a class="link event__link" href="https://whitney.org/exhibitions" target="_blank" rel="noopener">whitney.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Jan 24, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Anselm Kiefer, <em>Des Malers Atelier</em></h3>
+              <p class="event__venue">White Cube Bermondsey, London</p>
+              <p class="event__why">New paintings by Kiefer filling the Bermondsey gallery.</p>
+              <a class="link event__link" href="https://www.whitecube.com/exhibitions" target="_blank" rel="noopener">whitecube.com</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Jan 30, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>by Alison Knowles: A Retrospective (1960&ndash;2022)</em></h3>
+              <p class="event__venue">Grey Art Museum, New York University</p>
+              <p class="event__why">A retrospective spanning six decades of the Fluxus artist&rsquo;s work.</p>
+              <a class="link event__link" href="https://greyartmuseum.nyu.edu/exhibitions/" target="_blank" rel="noopener">greyartmuseum.nyu.edu</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Jan 31, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Krasner and Pollock: Past Continuous</em></h3>
+              <p class="event__venue">The Met Fifth Avenue, New York</p>
+              <p class="event__why">Lee Krasner and Jackson Pollock&rsquo;s careers side by side: the big Abstract Expressionist show of the season.</p>
+              <a class="link event__link" href="https://www.metmuseum.org/exhibitions" target="_blank" rel="noopener">metmuseum.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Feb 6, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Know-How for a New Era: City Living / City Learning, circa 1400&ndash;1550</em></h3>
+              <p class="event__venue">205 Hudson Gallery, Hunter College Art Galleries, New York</p>
+              <p class="event__why">Illuminated manuscripts and printed books on city life and learning in northern Europe.</p>
+              <a class="link event__link" href="https://huntercollegeart.com/2026/09/22/know-how-for-a-new-era-city-living-city-learning-circa-1400-1550-opening-reception-thursday-october-29-6-8pm/" target="_blank" rel="noopener">huntercollegeart.com</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Feb 7, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Sacred Splendor: Jewish Ritual Art and Christian Treasures from St. Vitus Cathedral in Prague</em></h3>
+              <p class="event__venue">The Jewish Museum, New York</p>
+              <p class="event__why">Treasures from Prague&rsquo;s cathedral shown alongside Jewish ritual objects.</p>
+              <a class="link event__link" href="https://thejewishmuseum.org/exhibitions/sacred-splendor-jewish-ritual-art-and-christian-treasures-from-st-vitus-cathedral-in-prague/" target="_blank" rel="noopener">thejewishmuseum.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Feb 14, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Abstract Expressionism: The East End, 1940 to Today</em></h3>
+              <p class="event__venue">Parrish Art Museum, Water Mill</p>
+              <p class="event__why">The story of Abstract Expressionism on the East End, told mostly through the museum&rsquo;s own collection.</p>
+              <a class="link event__link" href="https://parrishart.org/on-view/" target="_blank" rel="noopener">parrishart.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Feb 21, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Nicol&aacute;s Garc&iacute;a Uriburu: los caminos del agua</em></h3>
+              <p class="event__venue">CCS Bard Galleries, Annandale-on-Hudson</p>
+              <p class="event__why">A student-curated look at the Argentine artist known for dyeing canals green.</p>
+              <a class="link event__link" href="https://ccs.bard.edu/museum/exhibitions/1472-nicolas-garcia-uriburu-los-caminos-del-agua" target="_blank" rel="noopener">ccs.bard.edu</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Feb 22, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Kent Monkman, <em>Officer and Laughing Girl</em></h3>
+              <p class="event__venue">The Frick Collection, New York</p>
+              <p class="event__why">New paintings by Kent Monkman that respond to Vermeer.</p>
+              <a class="link event__link" href="https://www.frick.org/exhibitions/monkman" target="_blank" rel="noopener">frick.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Feb 26, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Material Interventions: New Faculty Exhibition</em></h3>
+              <p class="event__venue">Zuccaire Gallery, Stony Brook University, Long Island</p>
+              <p class="event__why">Painting, sculpture, printmaking, video and sound by six new art faculty; closed over the holiday break.</p>
+              <a class="link event__link" href="https://zuccairegallery.stonybrook.edu/exhibitions/material_interventions_newfaculty_2026.html" target="_blank" rel="noopener">zuccairegallery.stonybrook.edu</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Feb 27, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Brancusi: The Artist and His Studio</em></h3>
+              <p class="event__venue">The Museum of Modern Art, New York</p>
+              <p class="event__why">Constantin Brancusi through the lens of his Paris studio.</p>
+              <a class="link event__link" href="https://www.moma.org/calendar/exhibitions" target="_blank" rel="noopener">moma.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Mar 14, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Taryn Simon</h3>
+              <p class="event__venue">Solomon R. Guggenheim Museum, New York</p>
+              <p class="event__why">A new body of photographs, text, video and sculpture filling the entire Rotunda.</p>
+              <a class="link event__link" href="https://www.guggenheim.org/exhibitions" target="_blank" rel="noopener">guggenheim.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Mar 21, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>William Merritt Chase and Walter Granville-Smith: American Impressionists of the East End</em></h3>
+              <p class="event__venue">Parrish Art Museum, Water Mill</p>
+              <p class="event__why">Two American Impressionists and their shared love of the East End landscape.</p>
+              <a class="link event__link" href="https://parrishart.org/on-view/" target="_blank" rel="noopener">parrishart.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Mar 21, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Art of Manga</em></h3>
+              <p class="event__venue">Brooklyn Museum, New York</p>
+              <p class="event__why">A big ticketed exhibition treating manga drawing as an art form.</p>
+              <a class="link event__link" href="https://www.brooklynmuseum.org/exhibitions/manga" target="_blank" rel="noopener">brooklynmuseum.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Spring 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Charles Burchfield: Elemental</em></h3>
+              <p class="event__venue">Whitney Museum of American Art, New York</p>
+              <p class="event__why">The visionary American watercolorist&rsquo;s landscapes of weather, seasons and sound.</p>
+              <a class="link event__link" href="https://whitney.org/exhibitions" target="_blank" rel="noopener">whitney.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Mar 28, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>artport: A History of Internet Art</em></h3>
+              <p class="event__venue">Whitney Museum of American Art, New York</p>
+              <p class="event__why">A look back at the Whitney&rsquo;s long-running online art portal and the history of internet art.</p>
+              <a class="link event__link" href="https://whitney.org/exhibitions" target="_blank" rel="noopener">whitney.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; May 9, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Eclipse of the Sun Now</em></h3>
+              <p class="event__venue">The Heckscher Museum of Art, Huntington</p>
+              <p class="event__why">On view at Huntington&rsquo;s art museum through early May.</p>
+              <a class="link event__link" href="https://www.heckscher.org/exhibitions/eclipse-of-the-sun-now/" target="_blank" rel="noopener">heckscher.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; May 10, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Roy Lichtenstein: Like New</em></h3>
+              <p class="event__venue">Whitney Museum of American Art, New York</p>
+              <p class="event__why">A new exhibition devoted to the Pop artist.</p>
+              <a class="link event__link" href="https://whitney.org/exhibitions" target="_blank" rel="noopener">whitney.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; May 16, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Graphic Devotions: Late Medieval European Blockbooks</em></h3>
+              <p class="event__venue">The Morgan Library &amp; Museum, New York</p>
+              <p class="event__why">Late medieval blockbooks: early printed books made from carved wooden blocks.</p>
+              <a class="link event__link" href="https://www.themorgan.org/exhibitions" target="_blank" rel="noopener">themorgan.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Jun 6, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Ruth Patir, <em>(M)otherland</em></h3>
+              <p class="event__venue">The Jewish Museum, New York</p>
+              <p class="event__why">A solo exhibition of the Israeli video artist.</p>
+              <a class="link event__link" href="https://thejewishmuseum.org/exhibitions/ruth-patir-motherland/" target="_blank" rel="noopener">thejewishmuseum.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Now &ndash; Jul 3, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Making Music: Helen Frankenthaler Prints from the New York University Art Collection</em></h3>
+              <p class="event__venue">Grey Art Museum, NYU, New York</p>
+              <p class="event__why">Frankenthaler&rsquo;s printmaking, drawn from NYU&rsquo;s own collection.</p>
+              <a class="link event__link" href="https://greyartmuseum.nyu.edu/exhibitions" target="_blank" rel="noopener">greyartmuseum.nyu.edu</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Jan 15 &ndash; Mar 14, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Didier William, <em>Time Portal</em></h3>
+              <p class="event__venue">Wallach Art Gallery, Columbia University, New York</p>
+              <p class="event__why">The artist&rsquo;s first survey in New York City, with prints, paintings and sculpture.</p>
+              <a class="link event__link" href="https://wallach.columbia.edu/content/didier-william-time-portal" target="_blank" rel="noopener">wallach.columbia.edu</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Jan 22 &ndash; 31, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">The Winter Show</h3>
+              <p class="event__venue">Park Avenue Armory, New York</p>
+              <p class="event__why">A long-running New York fair for art, antiques and design.</p>
+              <a class="link event__link" href="https://www.thewintershow.org/" target="_blank" rel="noopener">thewintershow.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Jan 28 &ndash; 30, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Art Basel Qatar</h3>
+              <p class="event__venue">Msheireb Downtown Doha, Qatar</p>
+              <p class="event__why">The second edition of Art Basel&rsquo;s newest fair.</p>
+              <a class="link event__link" href="https://www.artbasel.com/stories/art-basel-unveils-exhibitors-for-its-2027-qatar-edition" target="_blank" rel="noopener">artbasel.com</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Opens Jan 30, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Farah Al Qasimi, <em>TAILSPIN</em></h3>
+              <p class="event__venue">Whitney Museum of American Art, New York</p>
+              <p class="event__why">A major new show from the Brooklyn-based artist, known for saturated, layered photographs and installations.</p>
+              <a class="link event__link" href="https://whitney.org/exhibitions" target="_blank" rel="noopener">whitney.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Feb 4 &ndash; May 16, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">New Museum Triennial, <em>The Outside Expands</em></h3>
+              <p class="event__venue">New Museum, New York</p>
+              <p class="event__why">Early-career artists from around the world: 36 artists and collectives from 34 countries.</p>
+              <a class="link event__link" href="https://www.newmuseum.org/press-release/the-sixth-new-museum-triennial-the-outside-expands-opens-february-4-2027/" target="_blank" rel="noopener">newmuseum.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Opens Feb 6, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Sonya Kelliher-Combs, <em>TITIQ/MARK</em></h3>
+              <p class="event__venue">Whitney Museum of American Art, New York</p>
+              <p class="event__why">A forthcoming Whitney show by the Alaska-based I&ntilde;upiaq and Athabascan artist.</p>
+              <a class="link event__link" href="https://www.whitney.org/exhibitions" target="_blank" rel="noopener">whitney.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Feb 19 &ndash; Aug 1, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Do Ho Suh, <em>I dream in another language</em></h3>
+              <p class="event__venue">Solomon R. Guggenheim Museum, New York</p>
+              <p class="event__why">The artist&rsquo;s first major solo museum show in New York, with more than 50 works.</p>
+              <a class="link event__link" href="https://www.guggenheim.org/exhibition/i-dream-in-another-language-do-ho-suh" target="_blank" rel="noopener">guggenheim.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Feb 25 &ndash; 28, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Frieze Los Angeles</h3>
+              <p class="event__venue">Santa Monica Airport, California</p>
+              <p class="event__why">The eighth edition of Frieze&rsquo;s West Coast fair.</p>
+              <a class="link event__link" href="https://www.frieze.com/fairs/frieze-los-angeles" target="_blank" rel="noopener">frieze.com</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Mar 18 &ndash; 21, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Outsider Art Fair</h3>
+              <p class="event__venue">Metropolitan Pavilion, New York</p>
+              <p class="event__why">The fair devoted to self-taught and outsider artists.</p>
+              <a class="link event__link" href="https://www.outsiderartfair.com/visit" target="_blank" rel="noopener">outsiderartfair.com</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Mar 21 &ndash; Jul 31, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Mondrian Boogie Woogie</em></h3>
+              <p class="event__venue">The Museum of Modern Art, New York</p>
+              <p class="event__why">Mondrian&rsquo;s final New York years, reuniting <em>Broadway Boogie Woogie</em> and <em>Victory Boogie Woogie</em>.</p>
+              <a class="link event__link" href="https://press.moma.org/exhibition/mondrian/" target="_blank" rel="noopener">press.moma.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Mar 25 &ndash; 27, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Art Basel Hong Kong</h3>
+              <p class="event__venue">Hong Kong Convention and Exhibition Centre</p>
+              <p class="event__why">Art Basel&rsquo;s big Asia fair, with 232 exhibitors announced for 2027.</p>
+              <a class="link event__link" href="https://www.artbasel.com/stories/art-basel-unveils-gallery-line-up-for-its-2027-hong-kong-edition" target="_blank" rel="noopener">artbasel.com</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">May 12 &ndash; 16, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Frieze New York</h3>
+              <p class="event__venue">The Shed, New York</p>
+              <p class="event__why">New York&rsquo;s spring fair, bringing galleries from around the world to Hudson Yards.</p>
+              <a class="link event__link" href="https://www.frieze.com/fairs/frieze-new-york" target="_blank" rel="noopener">frieze.com</a>
+            </div>
+          </li>
+        </ul>
+        <p class="events__note">Dates are taken from each organizer&rsquo;s website. Please check with the venue before you go.</p>
+      </div>
+    </section>
+
+    <!-- ================= OPPORTUNITIES ================= -->
+    <section class="section--tight acq-section" id="opportunities">
+      <div class="container">
+        <h2 class="about__title">Opportunities</h2>
+        <p class="inquiries__intro">
+          Art jobs, open calls, grants and residencies. Know of one?
+          <a class="link" href="#share">Send it to me below.</a>
+        </p>
+        <ul class="events">
+          <li class="event">
+            <p class="event__date">Deadline Dec 31, 2026</p>
+            <div class="event__body">
+              <h3 class="event__title">Belle da Costa Greene Curatorial Fellowships</h3>
+              <p class="event__venue">The Morgan Library &amp; Museum, New York</p>
+              <p class="event__why">Two-year, full-time fellowships ($56,000 a year plus travel funds); no visa sponsorship.</p>
+              <a class="link event__link" href="https://www.themorgan.org/opportunities/fellowships/greene-fellowship" target="_blank" rel="noopener">themorgan.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Deadline Jan 3, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title"><em>Glimmer</em>: Members&rsquo; Show open call</h3>
+              <p class="event__venue">East End Arts, Riverhead</p>
+              <p class="event__why">Members may submit one work online (submission fee applies); the show runs January 23 to February 27.</p>
+              <a class="link event__link" href="https://eastendarts.org/2027-elizabeth-richard-memorial-members-show-glimmer/" target="_blank" rel="noopener">eastendarts.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Deadline Jan 3, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Curatorial Fellowship 2027 (extended)</h3>
+              <p class="event__venue">Bronx Council on the Arts, New York</p>
+              <p class="event__why">A paid, part-time six-month fellowship ($4,000) for a Bronx resident, working on Longwood Art Gallery exhibitions.</p>
+              <a class="link event__link" href="https://bronxcouncilonthearts.submittable.com/submit/372734/open-call-curatorial-fellowship-2027" target="_blank" rel="noopener">bronxcouncilonthearts.submittable.com</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Deadline Jan 15, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Bronx Recognizes Its Own (BRIO) Artist Award</h3>
+              <p class="event__venue">Grant &middot; Bronx Council on the Arts</p>
+              <p class="event__why">Awards of $10,000 for individual Bronx artists; see the guidelines for eligibility.</p>
+              <a class="link event__link" href="https://www.bronxarts.org/grants/bronx-recognizes-its-own" target="_blank" rel="noopener">bronxarts.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Rolling from Jan 25, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Curatorial Fellow, Busch-Reisinger Museum</h3>
+              <p class="event__venue">Art job &middot; Harvard Art Museums, Cambridge, Massachusetts</p>
+              <p class="event__why">A two-year, on-site fellowship ($60,000 a year plus benefits) for someone with an art history MA; German is preferred.</p>
+              <a class="link event__link" href="https://callforcurators.com/call/curatorial-fellow-55/" target="_blank" rel="noopener">callforcurators.com</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Deadline Jan 31, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">Curatorial Open Call</h3>
+              <p class="event__venue">Shelley &amp; Donald Rubin Foundation, The 8th Floor, New York</p>
+              <p class="event__why">Propose a spring 2028 exhibition: $3,000 curator fee plus $2,000 for the catalogue essay, no application fee; open to art historians and curators with U.S. work authorization.</p>
+              <a class="link event__link" href="https://www.sdrubin.org/curators" target="_blank" rel="noopener">sdrubin.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Deadline Mar 1, 2027</p>
+            <div class="event__body">
+              <h3 class="event__title">apexart International Open Call</h3>
+              <p class="event__venue">Exhibitions outside New York City</p>
+              <p class="event__why">Submissions open February 1: a 500-word group show idea, no fee, with a $10,000 exhibition budget including up to $2,000 for the curator.</p>
+              <a class="link event__link" href="https://apexart.org/opencallsprocess.php" target="_blank" rel="noopener">apexart.org</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Ongoing</p>
+            <div class="event__body">
+              <h3 class="event__title">Open Call for Curatorial Projects</h3>
+              <p class="event__venue">The Latinx Project at NYU, New York</p>
+              <p class="event__why">Emerging and mid-career curators can email group exhibition pitches at any time.</p>
+              <a class="link event__link" href="https://www.latinxproject.nyu.edu/curatorial-pitch-guidelines" target="_blank" rel="noopener">latinxproject.nyu.edu</a>
+            </div>
+          </li>
+          <li class="event">
+            <p class="event__date">Ongoing</p>
+            <div class="event__body">
+              <h3 class="event__title">Creative West grants &amp; programs</h3>
+              <p class="event__venue">Grants, fellowships and touring support &middot; western U.S.</p>
+              <p class="event__why">The full list of Creative West funding, including the National Arts Futures Fellowship and TourWest. New cycles open throughout the year.</p>
+              <a class="link event__link" href="https://creativewestgrants.gosmart.org/" target="_blank" rel="noopener">creativewestgrants.gosmart.org</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= SHARE AN EVENT ================= -->
+    <section class="section inquiries" id="share">
+      <div class="container">
+        <h2 class="about__title">Share an Event or Opportunity</h2>
+        <p class="inquiries__intro">
+          Hosting an exhibition, hiring, or running an open call? Tell me about it. Everything is reviewed
+          before it&rsquo;s posted.
+        </p>
+
+        <form class="inquiry" data-endpoint="https://formspree.io/f/xyekejkr" method="post" aria-describedby="inquiry-status">
+          <div class="inquiry__row">
+            <div class="inquiry__field">
+              <label for="ev-name">Your name</label>
+              <input id="ev-name" name="name" type="text" autocomplete="name" required maxlength="100">
+            </div>
+            <div class="inquiry__field">
+              <label for="ev-email">Your email</label>
+              <input id="ev-email" name="email" type="email" autocomplete="email" required maxlength="150">
+            </div>
+          </div>
+
+          <div class="inquiry__row">
+            <div class="inquiry__field">
+              <label for="ev-type">Type</label>
+              <select id="ev-type" name="inquiry_type" autocomplete="off" required>
+                <option value="">Choose one</option>
+                <option>Exhibition or event</option>
+                <option>Art fair</option>
+                <option>Art job</option>
+                <option>Open call, grant or residency</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="inquiry__field">
+              <label for="ev-title">Title</label>
+              <input id="ev-title" name="event_title" type="text" required maxlength="200">
+            </div>
+          </div>
+
+          <div class="inquiry__row">
+            <div class="inquiry__field">
+              <label for="ev-dates">Date(s) or deadline</label>
+              <input id="ev-dates" name="event_dates" type="text" maxlength="120" placeholder="e.g. Nov 5&ndash;12, 2026">
+            </div>
+            <div class="inquiry__field">
+              <label for="ev-place">Location <span class="inquiry__optional">(optional)</span></label>
+              <input id="ev-place" name="event_location" type="text" maxlength="200" placeholder="Venue and city, or &ldquo;online&rdquo;">
+            </div>
+          </div>
+
+          <div class="inquiry__field">
+            <label for="ev-link">Link <span class="inquiry__optional">(optional)</span></label>
+            <input id="ev-link" name="event_link" type="url" maxlength="300" placeholder="https://">
+          </div>
+
+          <div class="inquiry__field">
+            <label for="ev-message">Details</label>
+            <textarea id="ev-message" name="message" required minlength="10" maxlength="5000"></textarea>
+          </div>
+
+          <!-- Spam trap: hidden from people; bots tend to fill it in -->
+          <div class="inquiry__hp" aria-hidden="true">
+            <label for="ev-website">Leave this field empty</label>
+            <input id="ev-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" name="_subject" value="Event / opportunity submission from fleschgallery.com">
+          <input type="hidden" name="form_page" value="Events">
+
+          <div class="inquiry__actions">
+            <button class="btn" type="submit">Send</button>
+            <p class="inquiry__status" id="inquiry-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div data-footer></div>
+</body>
+</html>
