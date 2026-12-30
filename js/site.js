@@ -15,9 +15,9 @@
   var NAV_LINKS = [
     { label: "Home",                         href: "index.html" },
     { label: "Acquisitions",                 href: "acquisitions.html" },
+    { label: "Services",                     href: "consultations.html" },
     { label: "Artists",                      href: "artists.html" },
     { label: "In The Flesch",                href: "in-the-flesch.html" },
-    { label: "Services",                     href: "consultations.html" },
     { label: "Events",                       href: "events.html" },
     { label: "Reading List",                 href: "reading.html" },
     { label: "Madeline Heller",              href: "https://madelineheller.com" }

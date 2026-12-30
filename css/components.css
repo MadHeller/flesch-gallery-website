@@ -142,7 +142,7 @@
 }
 .site-nav__toggle svg { width: 26px; height: 26px; stroke: currentColor; }
 
-@media (max-width: 1360px) {   /* collapse to the menu button below this width */
+@media (max-width: 1000px) {   /* collapse to the menu button below this width */
   .site-nav__toggle { display: inline-flex; }
   .site-nav__links {
     position: fixed;
