@@ -10,12 +10,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Asset&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/tokens.css?v=20261230i">
-  <link rel="stylesheet" href="css/base.css?v=20261230i">
-  <link rel="stylesheet" href="css/components.css?v=20261230i">
-  <link rel="stylesheet" href="css/pages.css?v=20261230i">
-  <script src="js/site.js?v=20261230i" defer></script>
-  <script src="js/contact.js?v=20261230i" defer></script>
+  <link rel="stylesheet" href="css/tokens.css?v=20261231h">
+  <link rel="stylesheet" href="css/base.css?v=20261231h">
+  <link rel="stylesheet" href="css/components.css?v=20261231h">
+  <link rel="stylesheet" href="css/pages.css?v=20261231h">
+  <script src="js/site.js?v=20261231h" defer></script>
+  <script src="js/contact.js?v=20261231h" defer></script>
   <!-- Visitor statistics (GoatCounter: privacy-friendly, no cookies). Dashboard: https://madelineheller.goatcounter.com -->
   <script data-goatcounter="https://madelineheller.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -40,6 +40,28 @@
           <a href="#how">How it works</a>
           <a href="#questions">Questions &amp; quotes</a>
         </nav>
+      </div>
+    </section>
+
+    <section class="posters" aria-label="Flesch services">
+      <div class="container"><h2 class="offers__title">Services at a glance</h2></div>
+      <div class="posters__track">
+        <div class="posters__set">
+          <a class="posters__item" href="#services"><img src="assets/images/posters/poster-consultations.jpg" alt="One-to-one consultations through Flesch: collector consultation, art and object assessment and artist career session, with prices" loading="lazy" decoding="async"></a>
+          <a class="posters__item" href="#services"><img src="assets/images/posters/poster-collector.jpg" alt="Collector Consultation, 45 minutes, $125: new to collecting art or not sure where to start" loading="lazy" decoding="async"></a>
+          <a class="posters__item" href="#sourcing"><img src="assets/images/posters/poster-sourcing.jpg" alt="Art sourcing through Flesch: a work by Bertha E. Jaques, Wool Grass, shown hanging in a bedroom" loading="lazy" decoding="async"></a>
+          <a class="posters__item" href="#services"><img src="assets/images/posters/poster-assessment.jpg" alt="Art and Object Assessment: a 30-minute informal opinion on inherited or estate pieces, $75" loading="lazy" decoding="async"></a>
+          <a class="posters__item" href="#services"><img src="assets/images/posters/poster-career.jpg" alt="Artist Career Session, 45 minutes, $100: portfolio, artist statement, pricing and next steps" loading="lazy" decoding="async"></a>
+          <a class="posters__item" href="#websites"><img src="assets/images/posters/poster-websites.jpg" alt="A website should present your work the way a curator would: Flesch designs websites for artists and art businesses" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="posters__set" aria-hidden="true">
+          <a class="posters__item" href="#services" tabindex="-1"><img src="assets/images/posters/poster-consultations.jpg" alt="" loading="lazy" decoding="async"></a>
+          <a class="posters__item" href="#services" tabindex="-1"><img src="assets/images/posters/poster-collector.jpg" alt="" loading="lazy" decoding="async"></a>
+          <a class="posters__item" href="#sourcing" tabindex="-1"><img src="assets/images/posters/poster-sourcing.jpg" alt="" loading="lazy" decoding="async"></a>
+          <a class="posters__item" href="#services" tabindex="-1"><img src="assets/images/posters/poster-assessment.jpg" alt="" loading="lazy" decoding="async"></a>
+          <a class="posters__item" href="#services" tabindex="-1"><img src="assets/images/posters/poster-career.jpg" alt="" loading="lazy" decoding="async"></a>
+          <a class="posters__item" href="#websites" tabindex="-1"><img src="assets/images/posters/poster-websites.jpg" alt="" loading="lazy" decoding="async"></a>
+        </div>
       </div>
     </section>
 
@@ -76,17 +98,20 @@
     <section class="section--tight acq-section" id="sourcing">
       <div class="container">
         <h2 class="about__title">Art Sourcing</h2>
-        <div class="service service--feature">
-          <h3 class="service__title">Finding a Work for You</h3>
-          <p class="service__meta">By inquiry &middot; <span class="service__price">Request details</span></p>
-          <p>Looking for a particular artist, period or kind of piece? Tell me what you have in mind, along with your budget and timing, and I&rsquo;ll search for it on your behalf, drawing on auctions, dealers and estate sales.</p>
-          <ul class="service__list">
-            <li>A specific artist, medium, subject or size, or a work to suit a particular room</li>
-            <li>Each candidate checked for condition and priced against comparable sales</li>
-            <li>A short written summary of the options, so you can decide with confidence</li>
-          </ul>
-          <p class="service__who"><strong>For:</strong> Collectors, interior designers, and anyone searching for something specific.</p>
-          <a class="btn service__book" href="#questions" data-inquiry-type="Art Sourcing">Request details</a>
+        <div class="feature-split">
+          <div class="service service--feature">
+            <h3 class="service__title">Finding a Work for You</h3>
+            <p class="service__meta">By inquiry &middot; <span class="service__price">Request details</span></p>
+            <p>Looking for a particular artist, period or kind of piece? Tell me what you have in mind, along with your budget and timing, and I&rsquo;ll search for it on your behalf, drawing on auctions, dealers and estate sales.</p>
+            <ul class="service__list">
+              <li>A specific artist, medium, subject or size, or a work to suit a particular room</li>
+              <li>Each candidate checked for condition and priced against comparable sales</li>
+              <li>A short written summary of the options, so you can decide with confidence</li>
+            </ul>
+            <p class="service__who"><strong>For:</strong> Collectors, interior designers, and anyone searching for something specific.</p>
+            <a class="btn service__book" href="#questions" data-inquiry-type="Art Sourcing">Request details</a>
+          </div>
+          <figure class="feature-split__media"><img src="assets/images/service-sourcing.jpg" width="1200" height="1000" alt="A work by Bertha E. Jaques, Wool Grass, hanging in a calm, light-filled bedroom" loading="lazy" decoding="async"></figure>
         </div>
       </div>
     </section>
@@ -94,18 +119,21 @@
     <section class="section--tight acq-section" id="websites">
       <div class="container">
         <h2 class="about__title">Websites</h2>
-        <div class="service service--feature">
-          <h3 class="service__title">Website Design for Artists &amp; Art Businesses</h3>
-          <p class="service__meta">Priced by project &middot; <span class="service__price">Request a quote</span></p>
-          <p>A clean, professional website that presents your work the way a curator would: a portfolio of your art, an about page, and an easy way for people to get in touch. I designed and built this website myself.</p>
-          <ul class="service__list">
-            <li>A design tailored to your work, which looks good on phones and computers</li>
-            <li>Portfolio and exhibition pages, with your images arranged and captioned</li>
-            <li>Contact or enquiry forms, and online booking and payments if you need them</li>
-            <li>Set up so your site can be found on Google, connected to your own web address</li>
-          </ul>
-          <p class="service__who"><strong>For:</strong> Artists, galleries, dealers and small creative businesses.</p>
-          <a class="btn service__book" href="#questions" data-inquiry-type="Website Design">Request a quote</a>
+        <div class="feature-split feature-split--flip">
+          <div class="service service--feature">
+            <h3 class="service__title">Website Design for Artists &amp; Art Businesses</h3>
+            <p class="service__meta">Priced by project &middot; <span class="service__price">Request a quote</span></p>
+            <p>A clean, professional website that presents your work the way a curator would: a portfolio of your art, an about page, and an easy way for people to get in touch. I designed and built this website myself.</p>
+            <ul class="service__list">
+              <li>A design tailored to your work, which looks good on phones and computers</li>
+              <li>Portfolio and exhibition pages, with your images arranged and captioned</li>
+              <li>Contact or enquiry forms, and online booking and payments if you need them</li>
+              <li>Set up so your site can be found on Google, connected to your own web address</li>
+            </ul>
+            <p class="service__who"><strong>For:</strong> Artists, galleries, dealers and small creative businesses.</p>
+            <a class="btn service__book" href="#questions" data-inquiry-type="Website Design">Request a quote</a>
+          </div>
+          <figure class="feature-split__media"><img src="assets/images/service-websites.jpg" width="1200" height="833" alt="The Flesch website shown on a laptop screen, with its moving strip of artworks" loading="lazy" decoding="async"></figure>
         </div>
       </div>
     </section>

@@ -824,3 +824,52 @@
 .offer:hover { transform: none; opacity: 1; border-color: var(--c-lilac); background: rgba(179, 168, 201, 0.08); }
 .offer__title { margin-top: 0; }
 .project-hero__subtitle--wide { max-width: none; }
+
+/* Poster carousel (home + services) */
+.posters { overflow: hidden; padding: var(--sp-4) 0; -webkit-mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent); }
+.posters .offers__title { text-align: center; margin-bottom: var(--sp-3); }
+.posters__track { display: flex; width: max-content; animation: artstrip-scroll var(--poster-time, 70s) linear infinite; }
+.posters:hover .posters__track, .posters:focus-within .posters__track { animation-play-state: paused; }
+.posters__set { display: flex; gap: var(--sp-4); padding-right: var(--sp-4); }
+.posters__item { flex: none; display: block; }
+.posters__item img { display: block; height: clamp(320px, 46vw, 520px); width: auto; max-width: none; border-radius: var(--radius); transition: transform 0.3s ease; }
+.posters__item:hover img, .posters__item:focus-visible img { transform: scale(1.02); }
+@media (prefers-reduced-motion: reduce) {
+  .posters { overflow-x: auto; }
+  .posters__track { animation: none; }
+  .posters__set[aria-hidden="true"] { display: none; }
+}
+
+/* Services page: picture beside the Art Sourcing and Websites boxes */
+.feature-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr); gap: var(--sp-4); max-width: 1100px; margin: 0 auto; align-items: stretch; }
+.feature-split--flip { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr); }
+.feature-split--flip .feature-split__media { order: -1; }
+.feature-split .service--feature { max-width: none; margin: 0; }
+.feature-split__media { margin: 0; align-self: center; border-radius: var(--radius); overflow: hidden; border: 1px solid rgba(182, 172, 198, 0.4); }
+.feature-split__media img { display: block; width: 100%; height: auto; }
+@media (max-width: 860px) {
+  .feature-split, .feature-split--flip { grid-template-columns: 1fr; max-width: 640px; }
+  .feature-split__media, .feature-split--flip .feature-split__media { order: -1; min-height: 0; }
+}
+/* Services page: larger, easier-to-read text in How It Works and Questions & Quotes */
+#how .steps { max-width: 860px; }
+#how .steps li { font-size: 1.3rem; line-height: 1.7; margin-bottom: var(--sp-3); }
+#how .services__small { font-size: 1.15rem; line-height: 1.7; opacity: 1; max-width: 62ch; margin-inline: auto; }
+#questions .inquiries__intro { font-size: 1.55rem; line-height: 1.7; max-width: 56ch; }
+
+/* Artists page: larger, easier-to-read text */
+#looking-for .inquiries__intro, #offer .inquiries__intro, #submit .inquiries__intro { font-size: 1.55rem; line-height: 1.7; max-width: 56ch; }
+#offer .offer-list { max-width: 1100px; }
+#offer .offer-list__title { font-size: 1.7rem; }
+#offer .offer-list__item p { font-size: 1.25rem; line-height: 1.65; }
+.theme-project .flesch-about__text p { font-size: 1.2rem; line-height: 1.65; max-width: 66ch; }
+
+/* In The Flesch: bigger post cards that stand out */
+.zine { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: var(--sp-5) var(--sp-4); }
+.zine__item { padding: var(--sp-3); border: 1px solid rgba(182, 172, 198, 0.35); border-radius: var(--radius); transition: border-color 0.2s ease, transform 0.2s ease; }
+.zine__item:hover, .zine__item:focus-within { border-color: var(--c-lilac); transform: translateY(-3px); }
+.zine__date { font-size: 0.95rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c-lilac); opacity: 1; font-weight: 600; }
+.zine__title { font-size: 1.7rem; line-height: 1.25; margin: var(--sp-1) 0 var(--sp-2); }
+.zine__title a { color: var(--c-white); }
+.zine__text { font-family: var(--font-sans); font-size: 1.15rem; line-height: 1.6; opacity: 0.9; }
+#be-part .inquiries__intro { font-size: 1.55rem; line-height: 1.7; max-width: 56ch; }
